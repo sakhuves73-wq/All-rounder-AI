@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Omni AI</string>
+    <string name="accessibility_service_description">Provides Smart Automations enabling local task scripting, simulated gestures, auto-clicking, and content scrolling on request.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Omni AI",
+  "description": "Powerful All-in-One AI digital assistant featuring chat, voice, image generation, file automation, and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
